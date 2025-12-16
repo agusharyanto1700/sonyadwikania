@@ -1,0 +1,41 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="512" height="512" fill="url(#bgGradient)" />
+  
+  <!-- Main Circle -->
+  <circle cx="256" cy="256" r="200" fill="white" opacity="0.95" />
+  
+  <!-- Water Drop -->
+  <path d="M256 100 C180 100, 120 160, 120 220 C120 320, 256 420, 256 420 C256 420, 392 320, 392 220 C392 160, 332 100, 256 100 Z" fill="url(#dropGradient)" />
+  
+  <!-- Orange -->
+  <circle cx="256" cy="200" r="60" fill="#FFA500" />
+  <circle cx="256" cy="200" r="50" fill="#FF8C00" />
+  
+  <!-- Orange Segments -->
+  <path d="M256 150 L256 250 M206 200 L306 200 M226 170 L286 230 M286 170 L226 230" stroke="#FF6347" stroke-width="3" />
+  
+  <!-- Leaf -->
+  <path d="M300 180 Q320 160, 340 170 Q330 180, 300 180" fill="#4CAF50" />
+  
+  <!-- Company Name -->
+  <text x="256" y="320" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#2E7D32">SONYA</text>
+  <text x="256" y="350" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#2E7D32">DWI KANIA</text>
+  
+  <!-- Tagline -->
+  <text x="256" y="380" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#666">Fresh Beverages</text>
+  
+  <!-- Gradients -->
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF6B35;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#FFA500;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4CAF50;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="dropGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#87CEEB;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#4682B4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1E90FF;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+</svg>

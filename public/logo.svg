@@ -1,0 +1,26 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background Circle -->
+  <circle cx="100" cy="100" r="95" fill="url(#bgGradient)" />
+  
+  <!-- Drop Shape -->
+  <path d="M100 30 C70 30, 50 60, 50 90 C50 130, 100 170, 100 170 C100 170, 150 130, 150 90 C150 60, 130 30, 100 30 Z" fill="url(#dropGradient)" />
+  
+  <!-- Orange Slice -->
+  <path d="M100 60 C85 60, 75 70, 75 85 C75 100, 85 110, 100 110 C115 110, 125 100, 125 85 C125 70, 115 60, 100 60 Z" fill="#FFA500" />
+  <path d="M100 60 L100 110 M85 85 L115 85 M90 70 L110 100 M110 70 L90 100" stroke="#FF8C00" stroke-width="2" />
+  
+  <!-- Company Initials -->
+  <text x="100" y="140" font-family="Arial, sans-serif" font-size="24" font-weight="bold" text-anchor="middle" fill="white">SDK</text>
+  
+  <!-- Gradients -->
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF6B35;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4CAF50;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="dropGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#87CEEB;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4682B4;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+</svg>
